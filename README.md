@@ -45,7 +45,7 @@
 ## 開発環境の立ち上げ
 
 **必要なのは Docker だけです。** ホストに Ruby も PostgreSQL も入れる必要はありません
-（コンテナの中は Ruby 3.4.12 / Rails 8.1 / PostgreSQL）。
+（コンテナの中は Ruby 3.4.13 / Rails 8.1 / PostgreSQL）。
 
 ```
 git clone https://github.com/yuu-onsoku/sotusei.git
@@ -93,7 +93,7 @@ docker compose up
 
 | カテゴリ | 技術 | 備考 |
 | --- | --- | --- |
-| 開発言語 | Ruby 3.4.12 | |
+| 開発言語 | Ruby 3.4.13 | |
 | フレームワーク | Rails 8.1 | |
 | データベース | PostgreSQL | |
 | 認証 | Devise（+ devise-i18n） | パスワード再設定メールあり |
